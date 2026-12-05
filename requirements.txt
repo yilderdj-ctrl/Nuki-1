@@ -1,0 +1,6 @@
+# Nuki - dependencias minimas
+# Rangos compatibles con Python 3.10+ y Streamlit Community Cloud.
+# pip instala la version mas reciente dentro de cada rango.
+streamlit>=1.40,<2
+pandas>=2.2,<4
+plotly>=5.24,<7
